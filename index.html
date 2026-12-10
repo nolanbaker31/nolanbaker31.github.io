@@ -55,18 +55,8 @@
             <section>
                 <h1>
                   <span>HELLO!</span>
-                  I’m Nolan Baker, <br> recent Computer Engineering B.S. graduate.
+                  I’m Nolan Baker, <br> System Validation Engineer at Cornelis Networks.
                 </h1>
-                <ul class="ds-numbervalulist">
-                  <li>
-                    <strong>232</strong>
-                    <span>Github Contributions in the last year</span>
-                  </li>
-                  <!-- <li>
-                    <strong>#</strong>
-                    <span>Projects</span>
-                  </li> -->
-                </ul>
             </section>
           </div>
         </div>
@@ -79,7 +69,8 @@
       <div class="container">
         <section>
             <h2 class="ds-heading">About Me</h2>
-            <p>I'm a passionate computer engineering graduate from the University of Delaware, equipped with a Bachelor of Science degree. Throughout my academic journey, I gained a strong foundation in various areas, including FPGA design and programming, circuit design, 3D printing, and parallel programming. My specialization lies in High-Performance Computing (HPC), particularly in parallel computing techniques.</p>
+            <p>I'm a System Validation Engineer at Cornelis Networks, where I write Python and C automation to validate InfiniBand switches, NICs, and network fabrics across five major Linux distributions. I also build and maintain the shared multi-node lab the team tests on, and I maintain the Jenkins workflows that run our nightly link and performance testing.</p>
+            <p>I graduated from the University of Delaware in 2023 with a B.S. in Computer Engineering. Before Cornelis, I spent three summers on HPC research, including writing OpenMP validation tests for NERSC's Perlmutter and Cori supercomputers. That work led to posters at SC20 and SC21 and a co-authored paper on the SOLLVE OpenMP test suite.</p>
             <div class="ds-button-sec text-center">
                 <a href="/assets/Nolan_Baker_Resume.pdf" class="ds-button">Download Resume</a>
             </div>
@@ -95,28 +86,56 @@
           <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
              <h2 class="ds-heading">Core Skills</h2>
              <ul class="ds-skills-list">
-               <li>C</li>
-               <li>C++</li>
-               <li>VHDL</li>
                <li>Python</li>
-               <li>Assembly - ARM64, MIPS</li>
-               <li>Github</li>
-               <li>Parallel Computing - OpenMP, Cuda, Pthreads, MPI</li>
+               <li>C</li>
+               <li>Linux (5 major distributions)</li>
+               <li>Jenkins CI</li>
+               <li>Ansible</li>
+               <li>Kubernetes</li>
+               <li>Parallel Computing - OpenMP, MPI, Pthreads, Cuda</li>
              </ul>
           </div>
           <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
             <h2 class="ds-heading">Other Skills</h2>
             <ul class="ds-skills-list">
+              <li>Git / GitHub</li>
+              <li>Jira</li>
+              <li>VHDL</li>
+              <li>Assembly - ARM64, MIPS</li>
               <li>Embedded Systems</li>
-              <li>Linux</li>
               <li>SLURM</li>
-              <li>HTML/CSS</li>
+              <li>HTML/CSS, VBA</li>
             </ul>
           </div>
         </div>
       </div>
     </div>
     <!--  Skills -->
+
+   <!-- Work Experience -->
+   <div class="ds-experience-section">
+     <div class="container">
+        <h2 class="ds-heading">Experience</h2>
+        <div class="row ds-experience-list">
+            <div class="col-12">
+              <section>
+                <span class="ds-year">Aug 2023 - Present</span>
+                <h3 class="ds-officename">Cornelis Networks</h3>
+                <span class="ds-department">System Validation Engineer</span>
+                <ul>
+                  <li>Developed Python and C automation scripts for validating InfiniBand switches, NICs, high-speed network fabrics, and ASIC emulation platforms across functional and bare-metal test environments, running weekly regression testing of software and firmware releases across 5 major Linux distributions and catching regressions before release.</li>
+                  <li>Designed and maintained CI workflows using Jenkins and Excel VBA to automate nightly link validation and performance testing across 5 InfiniBand fabrics, cutting manual execution and report generation by about 2 hours per regression run.</li>
+                  <li>Built and maintained shared multi-node InfiniBand validation environments by installing and cabling switches, NICs, and host systems, provisioning Linux hosts with Cobbler, and configuring systems through BMC interfaces to support automated validation across the team.</li>
+                  <li>Contributed to a Python API for programmatic control of switches and NICs using low-level D-Bus interfaces and SSH, simplifying hardware interaction for the team's automated validation framework.</li>
+                  <li>Automated Kubernetes and SR-IOV validation by provisioning systems and virtual machines with Ansible and writing Python test scripts, using AI-assisted development tools (OpenCode) to speed up implementation.</li>
+                  <li>Investigated regression failures through root-cause analysis, reproducing issues and creating Jira tickets with detailed reproduction steps for engineering teams.</li>
+                </ul>
+              </section>
+            </div>
+        </div>
+     </div>
+   </div>
+   <!-- Work Experience -->
 
    <!-- Experience -->
    <div class="ds-experience-section">
@@ -130,7 +149,7 @@
                 <span class="ds-department">Student Researcher</span>
                 <p>Continued work on the <a class="text-primary" href="https://github.com/SOLLVE/sollve_vv/">SOLLVE OpenMP Verification & Validation testsuite</a>, where I:</p>
                 <ul>
-                  <li>Wrote, compiled and executed unit tests in C, C++ & Fortran to test and validate new OpenMP directives on NERSC's Perlmutter & Cori high-performance supercomputing systems. </li>
+                  <li>Wrote, compiled and executed unit tests in C to test and validate new OpenMP directives on NERSC's Perlmutter & Cori high-performance supercomputing systems. </li>
                   <li>Conducted analysis of compilers on high-performance systems to ensure compliance with OpenMP specifications.</li>
                   <li>Configured and maintained periodic test suite and module setup for tooling on supercomputing systems.</li>
                 </ul>
@@ -144,7 +163,7 @@
                 <p>Worked virtually on the <a class="text-primary" href="https://github.com/SOLLVE/sollve_vv/">SOLLVE OpenMP Verification & Validation testsuite</a>. Met daily with other interns & advisor to discuss academia, strategies & project goals. During the internship, I:</p>
                 <ul>
                   <li>Developed and configured a virtual machine on Jetstream Cloud system for testing of a Verification and Validation (V&V) suite, including the installation of compilers.</li>
-                  <li>Implemented unit tests in C, C++, & Fortran to validate newly introduced OpenMP directives on NSF Jetstream computing cloud infrastructure, including compilation and execution.</li>
+                  <li>Implemented unit tests in C to validate newly introduced OpenMP directives on NSF Jetstream computing cloud infrastructure, including compilation and execution.</li>
                   <li>Presented a <a class="text-primary" href="https://bit.ly/3jWsOwB">poster</a> at SC21 showcasing project work.</li>
                 </ul>
               </section>
@@ -327,9 +346,9 @@
           <span>Stay in touch</span>
           <h4>Ready to talk?</h4>
           <p>Feel free to contact me</p>
-          <a href="mailto:nolanb@udel.edu" class="ds-button">Email Me</a>
+          <a href="mailto:nolanbaker31@gmail.com" class="ds-button">Email Me</a>
         </section>
-        <span class="ds-copyright">© 2022 All rights reserved. Free minimal bootstrap template by <a href="https://designstub.com/" target="_blank">Designstub</a>.</span>
+        <span class="ds-copyright">© 2026 All rights reserved. Free minimal bootstrap template by <a href="https://designstub.com/" target="_blank">Designstub</a>.</span>
      </div>
    </footer>
 
